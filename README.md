@@ -3,6 +3,7 @@
 
 ## 
 Truy cập đường dẫn trên để hiển thị trang bên phía người dùng  http://localhost/cofe/index.php 
+##
 Truy cập đường dẫn trên để hiển thị trang bên phía admin/thu ngân http://localhost/cofe/admin/login.php
 
 ## Tài khoản thử
