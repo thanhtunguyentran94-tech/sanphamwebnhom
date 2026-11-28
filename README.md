@@ -2,9 +2,9 @@
 # Coffee House - Website quản lý quán cà phê
 
 ## 
-Truy cập đường dẫn trên để hiển thị trang bên phía người dùng  http://localhost/cofe/index.php 
+Truy cập đường dẫn  http://localhost/cofe/index.php  để hiển thị trang bên phía người dùng  
 ##
-Truy cập đường dẫn trên để hiển thị trang bên phía admin/thu ngân http://localhost/cofe/admin/login.php
+Truy cập đường dẫn http://localhost/cofe/admin/login.php để hiển thị trang bên phía admin/thu ngân 
 
 ## Tài khoản thử
 - Admin: [email:admin@coffeehouse.vn] / [mật khẩu:password]
